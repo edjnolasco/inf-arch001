@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "INF.5120.Arch001.Api", "INF.5120.Arch001.Api\INF.5120.Arch001.Api.csproj", "{D929E7D1-BFDF-4FBB-B840-87BC40B9FBBF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0E4C478A-F78E-4305-B1CB-AA7747537482}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D929E7D1-BFDF-4FBB-B840-87BC40B9FBBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D929E7D1-BFDF-4FBB-B840-87BC40B9FBBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D929E7D1-BFDF-4FBB-B840-87BC40B9FBBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D929E7D1-BFDF-4FBB-B840-87BC40B9FBBF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D929E7D1-BFDF-4FBB-B840-87BC40B9FBBF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8336D3F5-D647-4A02-B210-ADF959084C18}
+	EndGlobalSection
+EndGlobal
